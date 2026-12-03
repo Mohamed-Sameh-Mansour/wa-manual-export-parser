@@ -1,0 +1,21 @@
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.env
+
+# Raw exported WhatsApp chats & real outputs (Privacy protection)
+*.txt
+!requirements.txt
+*.zip
+*.xlsx
+!sample_output/*.xlsx
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
